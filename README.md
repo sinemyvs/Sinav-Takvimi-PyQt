@@ -8,7 +8,7 @@ Bu proje, üniversitelerdeki karmaşık sınav planlama ve oturma düzeni oluşt
 ![img_3.png](img_3.png)
 ![img_4.png](img_4.png)
 ![img_5.png](img_5.png)
-![img_6.png](img_6.png)
+
 ## Proje Özeti
 
 Üniversitelerde sınav takvimi hazırlama süreci, öğrenci çakışmaları, derslik kapasiteleri ve zaman kısıtları gibi birçok parametreyi içeren, hata yapmaya açık ve zaman alıcı bir iştir. Bu proje, bu süreci dijitalleştirerek bölüm koordinatörlerinin iş yükünü azaltmayı ve kaynakların (derslik, zaman) verimli kullanılmasını sağlamayı hedefler.
@@ -121,4 +121,5 @@ Dinamik-Sinav-Takvimi-PyQt/
 ```
 
 ---
+
 *Proje Sahibi: Sinem Yavaş*
