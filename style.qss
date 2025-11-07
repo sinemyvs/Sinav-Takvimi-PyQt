@@ -1,0 +1,102 @@
+/* style.qss - Modern Koyu Tema */
+
+QWidget {
+    background-color: #2c313c;
+    color: #f0f0f0;
+    border: none;
+    font-family: Segoe UI, Arial, sans-serif;
+}
+
+QTabWidget::pane {
+    border: 1px solid #444;
+    border-radius: 4px;
+}
+
+QTabBar::tab {
+    background-color: #2c313c;
+    color: #f0f0f0;
+    padding: 10px 20px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border: 1px solid #444;
+    border-bottom: none;
+}
+
+QTabBar::tab:selected {
+    background-color: #3e4452;
+    color: #ffffff;
+    border: 1px solid #0078d7;
+    border-bottom: none;
+}
+
+QTabBar::tab:!selected {
+    margin-top: 2px;
+}
+
+QPushButton {
+    background-color: #0078d7;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #005a9e;
+}
+
+QPushButton:pressed {
+    background-color: #004578;
+}
+
+QLineEdit, QSpinBox, QDateEdit, QComboBox {
+    background-color: #3e4452;
+    color: #f0f0f0;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDateEdit:focus, QComboBox:focus {
+    border: 1px solid #0078d7;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow.png); /* İkon gerekirse */
+}
+
+QTableWidget {
+    background-color: #3e4452;
+    gridline-color: #555;
+    border-radius: 4px;
+}
+
+QHeaderView::section {
+    background-color: #2c313c;
+    color: #f0f0f0;
+    padding: 5px;
+    border: 1px solid #555;
+    font-weight: bold;
+}
+
+QGroupBox {
+    border: 1px solid #555;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+}
+
+QListWidget {
+    background-color: #3e4452;
+    border-radius: 4px;
+}
